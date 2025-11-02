@@ -1,0 +1,75 @@
+
+body {
+  background: linear-gradient(135deg, #1e1e2f, #282846);
+  color: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.first_div {
+  text-align: center;
+  padding: 2rem 0;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+h1, h2 {
+  color: #ffcc66;
+  text-shadow: 0 0 10px rgba(255, 204, 102, 0.6);
+}
+
+.box {
+  margin: 2rem auto;
+  width: 85%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+ol, ul {
+  margin: 1rem 0;
+  padding-left: 2rem;
+}
+
+ol li, ul li {
+  margin: 0.5rem 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+th, td {
+  padding: 1rem;
+  text-align: left;
+  vertical-align: middle;
+}
+
+th {
+  background: #ffcc66;
+  color: #1e1e2f;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+td.lang {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: bold;
+}
+
+td.lang img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #fff;
+  padding: 5px;
+}
+
